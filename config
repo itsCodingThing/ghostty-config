@@ -48,18 +48,22 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
+theme = Ayu
 mouse-hide-while-typing = false
 copy-on-select = true
 confirm-close-surface = false
 link-url = true
 window-padding-balance = true
-fullscreen = true
 maximize = true
+
+gtk-titlebar-style = tabs
+gtk-tabs-location = bottom
 
 background = #171717
 foreground = #C5C8C6
 
 background-opacity = 0.9
-background-image = /home/bpsingh/Pictures/meme1.jpeg
+background-image = ./code.jpg
+background-image-fit = none
 background-image-position = center
 background-image-opacity = 0.1
